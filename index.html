@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Image Page</title>
+    <title>Zuumer</title>
     <style>
-        /* စာမျက်နှာအလယ်မှာ ပုံကို သပ်သပ်ရပ်ရပ် ပြသဖို့ Style */
         body {
             margin: 0;
             padding: 20px;
@@ -13,7 +12,14 @@
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            background-color: #f4f4f9; /* နောက်ခံအရောင် ပြောင်းချင်ရင် ဒီမှာပြင်ပါ */
+            
+            /* နောက်ခံပုံ (Background) အပြည့်ထည့်ရန် */
+            background-image: url('https://i.postimg.cc/FkZqmYtj/image.jpg'); 
+            background-size: cover;       /* Screen အပြည့် ကွက်တိဖြစ်အောင် */
+            background-position: center;  /* ပုံကို အလယ်တည့်တည့် ချိန်ညှိရန် */
+            background-repeat: no-repeat; /* ပုံထပ်မနေအောင် */
+            background-attachment: fixed; /* Scroll ဆွဲရင်တောင် နောက်ခံငြိမ်နေအောင် */
+            background-color: #111;       /* ပုံမပွင့်ခင် ခဏပေါ်မယ့် အမည်းရောင် */
         }
 
         .image-container {
@@ -22,10 +28,11 @@
         }
 
         .image-container img {
-            max-width: 100%;
+            max-width: 220px; /* အလယ်ပုံအရွယ်အစားကို အခုပုံထဲကအတိုင်း သပ်သပ်ရပ်ရပ်ဖြစ်အောင် ညှိထားပါတယ် */
+            width: 100%;
             height: auto;
-            border-radius: 10px; /* ပုံထောင့်လေးတွေ ဝိုင်းချင်ရင် */
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* ပုံအရိပ်လေး ထည့်ထားပါတယ် */
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5); /* နောက်ခံပုံပေါ်မှာ ပိုကြွနေအောင် အရိပ်ပိုထည့်ထားပါတယ် */
         }
     </style>
 </head>
@@ -33,7 +40,7 @@
 
     <div class="image-container">
         <a href="https://postimg.cc/94NB9tbw" target="_blank" rel="noopener noreferrer">
-            <img src="https://i.postimg.cc/94NB9tbw/Picsart-26-11-30-19-32-58-840.jpg" alt="Picsart-26-11-30-19-32-58-840">
+            <img src="https://i.postimg.cc/94NB9tbw/Picsart-26-11-30-19-32-58-840.jpg" alt="Zuumer Logo">
         </a>
     </div>
 
