@@ -12,27 +12,31 @@
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            
-            /* နောက်ခံပုံ (Background) အပြည့်ထည့်ရန် */
-            background-image: url('https://i.postimg.cc/FkZqmYtj/image.jpg'); 
-            background-size: cover;       /* Screen အပြည့် ကွက်တိဖြစ်အောင် */
-            background-position: center;  /* ပုံကို အလယ်တည့်တည့် ချိန်ညှိရန် */
-            background-repeat: no-repeat; /* ပုံထပ်မနေအောင် */
-            background-attachment: fixed; /* Scroll ဆွဲရင်တောင် နောက်ခံငြိမ်နေအောင် */
-            background-color: #111;       /* ပုံမပွင့်ခင် ခဏပေါ်မယ့် အမည်းရောင် */
+            position: relative;
+
+            /* နောက်ခံပုံပေါ်မှာ အမည်းရောင် အလွှာပါးလေး ထပ်အုပ်ပြီး ကြည့်ကောင်းအောင် ညှိထားပါတယ် */
+            background-image:
+                linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                url('https://i.postimg.cc/TpQwN0sm/image.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-color: #111;
         }
 
         .image-container {
             max-width: 100%;
             text-align: center;
+            z-index: 1;
         }
 
         .image-container img {
-            max-width: 220px; /* အလယ်ပုံအရွယ်အစားကို အခုပုံထဲကအတိုင်း သပ်သပ်ရပ်ရပ်ဖြစ်အောင် ညှိထားပါတယ် */
+            max-width: 220px;
             width: 100%;
             height: auto;
             border-radius: 15px;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5); /* နောက်ခံပုံပေါ်မှာ ပိုကြွနေအောင် အရိပ်ပိုထည့်ထားပါတယ် */
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
         }
     </style>
 </head>
